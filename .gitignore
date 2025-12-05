@@ -1,0 +1,22 @@
+# OS / user-specific
+AppData/
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.vscode/extensions/
+.vscode/*.code-workspace
+
+# Logs / caches
+*.log
+**/log.txt
+
+# Node / Python / build output (if any)
+node_modules/
+dist/
+.build/
+
+# Editor helpers
+*.suo
+*.user
